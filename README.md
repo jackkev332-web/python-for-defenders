@@ -46,6 +46,7 @@ Series trailer: https://youtu.be/wD-6ig3VVv0
 | 35 | Watchdog v5.0: an AI triage assistant (the finale) | Expert | [ch5/ep35](ch5/ep35) | [watch](https://youtu.be/0uZla_WPxk0) |
 | 36 | Collect the evidence: copy every log safely | Intermediate | [ch6/ep36](ch6/ep36) | coming soon |
 | 37 | Seal the evidence: prove your logs weren't changed | Intermediate | [ch6/ep37](ch6/ep37) | coming soon |
+| 38 | Store incidents and compare days | Intermediate | [ch6/ep38](ch6/ep38) | coming soon |
 
 ## How to use
 
