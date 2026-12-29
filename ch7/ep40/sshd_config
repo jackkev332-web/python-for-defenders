@@ -1,0 +1,9 @@
+# practice file, not a real server
+Port 22
+PermitRootLogin yes
+PasswordAuthentication yes
+X11Forwarding no
+
+# added later, to make it safer
+PermitRootLogin no
+PasswordAuthentication no
