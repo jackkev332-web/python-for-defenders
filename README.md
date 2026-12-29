@@ -50,6 +50,7 @@ Series trailer: https://youtu.be/wD-6ig3VVv0
 | 39 | Which doors are open on your server? | Beginner | [ch7/ep39](ch7/ep39) | coming soon |
 | 40 | Are password logins really off? | Beginner | [ch7/ep40](ch7/ep40) | coming soon |
 | 41 | One report page you can show | Beginner | [ch7/ep41](ch7/ep41) | coming soon |
+| 42 | Are your packages patched? | Beginner | [ch8/ep42](ch8/ep42) | coming soon |
 
 ## How to use
 

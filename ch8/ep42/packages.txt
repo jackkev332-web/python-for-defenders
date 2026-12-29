@@ -1,0 +1,5 @@
+# A practice list, in the shape "pip freeze" prints.
+aiohttp==3.9.5
+Jinja2==3.1.6
+pillow==9.5.0
+requests==2.31.0
