@@ -55,6 +55,7 @@ Series trailer: https://youtu.be/wD-6ig3VVv0
 | 44 | Which Python did you check? | Beginner | [ch8/ep44](ch8/ep44) | coming soon |
 | 45 | All clear, nothing checked | Beginner | [ch8/ep45](ch8/ep45) | coming soon |
 | 46 | Is your backup complete? | Beginner | [ch9/ep46](ch9/ep46) | coming soon |
+| 47 | Your cleanup can delete your good backups | Beginner | [ch9/ep47](ch9/ep47) | coming soon |
 
 ## How to use
 
