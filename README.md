@@ -51,6 +51,7 @@ Series trailer: https://youtu.be/wD-6ig3VVv0
 | 40 | Are password logins really off? | Beginner | [ch7/ep40](ch7/ep40) | coming soon |
 | 41 | One report page you can show | Beginner | [ch7/ep41](ch7/ep41) | coming soon |
 | 42 | Are your packages patched? | Beginner | [ch8/ep42](ch8/ep42) | coming soon |
+| 43 | An empty answer is not safe | Beginner | [ch8/ep43](ch8/ep43) | coming soon |
 
 ## How to use
 
