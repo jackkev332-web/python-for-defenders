@@ -54,6 +54,7 @@ Series trailer: https://youtu.be/wD-6ig3VVv0
 | 43 | An empty answer is not safe | Beginner | [ch8/ep43](ch8/ep43) | coming soon |
 | 44 | Which Python did you check? | Beginner | [ch8/ep44](ch8/ep44) | coming soon |
 | 45 | All clear, nothing checked | Beginner | [ch8/ep45](ch8/ep45) | coming soon |
+| 46 | Is your backup complete? | Beginner | [ch9/ep46](ch9/ep46) | coming soon |
 
 ## How to use
 
