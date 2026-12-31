@@ -60,6 +60,7 @@ Series trailer: https://youtu.be/wD-6ig3VVv0
 | 49 | Can you get it back? | Beginner | [ch9/ep49](ch9/ep49) | coming soon |
 | 50 | Where do you keep the passwords? | Beginner | [ch10/ep50](ch10/ep50) | coming soon |
 | 51 | Can someone keep guessing forever? | Beginner | [ch10/ep51](ch10/ep51) | coming soon |
+| 52 | Can one login code work twice? | Beginner | [ch10/ep52](ch10/ep52) | coming soon |
 
 ## How to use
 
