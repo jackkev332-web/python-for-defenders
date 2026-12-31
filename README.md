@@ -58,6 +58,7 @@ Series trailer: https://youtu.be/wD-6ig3VVv0
 | 47 | Your cleanup can delete your good backups | Beginner | [ch9/ep47](ch9/ep47) | coming soon |
 | 48 | You copied the database. Is the data in it? | Beginner | [ch9/ep48](ch9/ep48) | coming soon |
 | 49 | Can you get it back? | Beginner | [ch9/ep49](ch9/ep49) | coming soon |
+| 50 | Where do you keep the passwords? | Beginner | [ch10/ep50](ch10/ep50) | coming soon |
 
 ## How to use
 
